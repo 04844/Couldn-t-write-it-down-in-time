@@ -9,3 +9,7 @@ https://canva.link/7lw7fexk93p4wyd
 
 สารหนูซื้อเรา
 เราซื้อ ภาษามือ
+
+# BeatNote
+ตอนนี่ เว็บ มี frontend  แปลเสียงเป็นข้อความได้
+13:44 กำลังทำ tech stack
